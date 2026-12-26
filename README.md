@@ -1,40 +1,103 @@
-# Hi, I'm Uttam Singh Thakur 👋
+<div align="center">
+  <img src="./assets/sci-fi-banner.svg" alt="Uttam Singh Thakur — Azure Cloud Support & Technical Support Engineer" width="100%" />
+  <br /><br />
+  <a href="https://uttamsinghthakur.github.io">
+    <img src="https://img.shields.io/badge/PORTFOLIO-LIVE_SITE-0b1220?style=for-the-badge&logo=googlechrome&logoColor=00f0ff&labelColor=061325" alt="Portfolio Website" />
+  </a>
+  <a href="https://linkedin.com/in/uttamsinghthakur">
+    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0b1220?style=for-the-badge&logo=linkedin&logoColor=38bdf8&labelColor=061325" alt="LinkedIn" />
+  </a>
+  <a href="https://x.com/uttamsinghthakur">
+    <img src="https://img.shields.io/badge/X-FOLLOW-0b1220?style=for-the-badge&logo=x&logoColor=e0f2fe&labelColor=061325" alt="X / Twitter" />
+  </a>
+  <img src="https://img.shields.io/badge/STATUS-OPEN_TO_WORK-0d9488?style=for-the-badge&labelColor=061325" alt="Open to Work" />
+</div>
 
-**Azure Cloud Support & Technical Support Engineer**  
-`2+ yrs Cloud Administration` · `AZ-900 Certified` · `Studying for AZ-104` · `Hyderabad, India`
+<br />
 
-I build practical labs, read-only diagnostic scripts, and incident-style runbooks for Azure cloud administration and IT support — clear, repeatable troubleshooting docs you can use on real tickets.
+```yaml
+# // MISSION BRIEFING
+pilot:       "Uttam Singh Thakur"
+role:        "Azure Cloud Support & Technical Support Engineer"
+experience:  "2+ years in Cloud Administration"
+clearance:   "AZ-900 Certified  |  AZ-104 In Progress"
+sector:      "Hyderabad, India  (Remote / Hybrid)"
+directive:   "Build repeatable labs, incident runbooks & read-only diagnostics
+              that turn complex cloud failures into calm, verified resolutions."
+```
 
-## 🔧 Focus Areas
-- **Azure Administration & Support:** Virtual Machines, VNets, Subnets, NSGs, Storage Accounts, Entra ID / RBAC, Azure Backup, Azure Monitor
-- **Troubleshooting & Diagnostics:** Connectivity triage (NSG, firewall, SSH/RDP, Serial Console), RBAC/access-denied checks, resource health, log analysis
-- **Automation & IaC:** Azure CLI, PowerShell, Bash, Terraform basics
-- **Operating Systems:** Windows Server & client administration, Linux CLI fundamentals
+<div align="center">
+  <img src="./assets/status-panel.svg" alt="Telemetry: 2+ yrs Cloud Administration, AZ-900 Certified, Hyderabad IN, Open to Support Roles" width="100%" />
+</div>
 
-## 📌 Featured Projects
+<br />
 
-| Repository | Focus | What's Inside |
-|------------|-------|---------------|
-| **[azure-cloud-support-portfolio](https://github.com/uttamsinghthakur/azure-cloud-support-portfolio)** | Cloud Support Runbooks | Incident-style troubleshooting guides (VM connectivity, Storage/RBAC 403, high CPU/disk, Backup & restore verification) |
-| **[azure-admin-labs](https://github.com/uttamsinghthakur/azure-admin-labs)** | Hands-On Labs | Repeatable Azure CLI labs covering Resource Groups, VNets, Linux VMs, Storage, and RBAC with verify + cleanup steps |
-| **[it-support-toolkit](https://github.com/uttamsinghthakur/it-support-toolkit)** | Support Diagnostics | Read-only PowerShell and Bash scripts that collect OS, CPU/RAM, disk, network, and process reports for tickets |
-| **[azure-cli-cheatsheet](https://github.com/uttamsinghthakur/azure-cli-cheatsheet)** | Daily Reference | Practical Azure CLI commands for day-to-day cloud support and administration |
-| **[Azure-Infrastructure-Automation-using-Terraform](https://github.com/uttamsinghthakur/Azure-Infrastructure-Automation-using-Terraform)** | Terraform / IaC | Starter Terraform configuration deploying Azure Resource Group, VNet, and Subnet |
+<img src="./assets/hud-divider.svg" alt="" width="100%" />
 
-> Side project: **[youtube-seo-toolkit](https://github.com/uttamsinghthakur/youtube-seo-toolkit)** — small Python helper and checklists for YouTube creators.
+## `// 01` ACTIVE OPERATIONS
 
-## 🛠️ Technical Skills
+| Sector | Mission Scope |
+| :--- | :--- |
+| **`[AZURE_CORE]`** | Virtual Machines, VNets, Subnets, NSGs, Storage Accounts, Entra ID / RBAC, Azure Backup, Azure Monitor |
+| **`[TRIAGE_OPS]`** | SSH/RDP connectivity isolation (NSG, UDR, firewall, Serial Console), HTTP `403` / RBAC tracing, log & metric analysis |
+| **`[AUTOMATION]`** | Azure CLI workflows, read-only PowerShell & Bash diagnostic collectors, Terraform starter infrastructure |
+| **`[SYSTEMS_OS]`** | Windows Server & client administration, Linux CLI diagnostics, TCP/IP & DNS troubleshooting |
 
-| Area | Tools & Services |
-|------|------------------|
-| **Cloud** | Microsoft Azure (VMs, VNet, NSG, Storage, RBAC, Backup, Monitor) |
-| **Scripting & CLI** | Azure CLI, PowerShell, Bash, Python (basics) |
-| **Systems & Networking** | Windows Server, Linux, TCP/IP, DNS, SSH, RDP, Firewall triage |
-| **IaC & Workflow** | Terraform (basics), Git, GitHub, Technical Documentation |
+<img src="./assets/hud-divider.svg" alt="" width="100%" />
 
-## 📫 Connect
-- **Portfolio:** [uttamsinghthakur.github.io](https://uttamsinghthakur.github.io)
-- **LinkedIn:** [linkedin.com/in/uttamsinghthakur](https://linkedin.com/in/uttamsinghthakur)
-- **X (Twitter):** [@uttamsinghthakur](https://x.com/uttamsinghthakur)
+## `// 02` DEPLOYED MODULES
 
-> Open to **Azure Cloud Support / Technical Support Engineer** opportunities (hybrid, remote, or Hyderabad).
+| Code | Module | Class | Summary |
+| :---: | :--- | :--- | :--- |
+| `M-01` | **[azure-cloud-support-portfolio](https://github.com/uttamsinghthakur/azure-cloud-support-portfolio)** | `RUNBOOKS` | Incident-style Azure troubleshooting guides (VM connectivity, Storage/RBAC `403`, CPU/disk pressure, Backup & restore drills) |
+| `M-02` | **[azure-admin-labs](https://github.com/uttamsinghthakur/azure-admin-labs)** | `LABS` | Hands-on Azure CLI labs for Resource Groups, VNets, Linux VMs, Storage & RBAC with verify + cleanup steps |
+| `M-03` | **[it-support-toolkit](https://github.com/uttamsinghthakur/it-support-toolkit)** | `DIAGNOSTICS` | Read-only PowerShell & Bash scripts producing clean ticket-ready system reports |
+| `M-04` | **[azure-cli-cheatsheet](https://github.com/uttamsinghthakur/azure-cli-cheatsheet)** | `REFERENCE` | Everyday Azure CLI command deck for rapid cloud support & admin tasks |
+| `M-05` | **[Azure-Infrastructure-Automation-using-Terraform](https://github.com/uttamsinghthakur/Azure-Infrastructure-Automation-using-Terraform)** | `IAC` | Starter Terraform configuration deploying Azure Resource Group, VNet & Subnet |
+
+<sub>`[AUX_MODULE]` &nbsp;**[youtube-seo-toolkit](https://github.com/uttamsinghthakur/youtube-seo-toolkit)** — compact Python helper and checklists for YouTube creators.</sub>
+
+<img src="./assets/hud-divider.svg" alt="" width="100%" />
+
+## `// 03` SYSTEM LOADOUT
+
+<div align="center">
+
+**Cloud & Infrastructure**  
+![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Azure CLI](https://img.shields.io/badge/Azure_CLI-0891B2?style=flat-square&logo=windowsterminal&logoColor=00f0ff)
+![Terraform](https://img.shields.io/badge/Terraform_Basics-0b1220?style=flat-square&logo=terraform&logoColor=7dd3fc)
+![Git](https://img.shields.io/badge/Git-0b1220?style=flat-square&logo=git&logoColor=38bdf8)
+![GitHub](https://img.shields.io/badge/GitHub-0b1220?style=flat-square&logo=github&logoColor=e0f2fe)
+
+**Automation & Diagnostics**  
+![PowerShell](https://img.shields.io/badge/PowerShell-0b1220?style=flat-square&logo=powershell&logoColor=38bdf8)
+![Bash](https://img.shields.io/badge/Bash-0b1220?style=flat-square&logo=gnubash&logoColor=5eead4)
+![Python](https://img.shields.io/badge/Python_Basics-0b1220?style=flat-square&logo=python&logoColor=7dd3fc)
+![Azure Monitor](https://img.shields.io/badge/Azure_Monitor_%26_KQL-0b1220?style=flat-square&logoColor=00f0ff)
+
+**Systems & Networking**  
+![Windows Server](https://img.shields.io/badge/Windows_Server-0b1220?style=flat-square&logo=windows&logoColor=38bdf8)
+![Linux](https://img.shields.io/badge/Linux-0b1220?style=flat-square&logo=linux&logoColor=5eead4)
+![Networking](https://img.shields.io/badge/TCP%2FIP_%C2%B7_DNS_%C2%B7_NSG_%C2%B7_VNet-0b1220?style=flat-square&logoColor=00f0ff)
+![SSH & RDP](https://img.shields.io/badge/SSH_%26_RDP_Triage-0b1220?style=flat-square&logoColor=7dd3fc)
+
+</div>
+
+<img src="./assets/hud-divider.svg" alt="" width="100%" />
+
+## `// 04` COMMS UPLINK
+
+```text
+> uplink --target "uttamsinghthakur"
+  [PORTFOLIO]  https://uttamsinghthakur.github.io
+  [LINKEDIN]   https://linkedin.com/in/uttamsinghthakur
+  [X/TWITTER]  https://x.com/uttamsinghthakur
+  [STATUS]     Accepting Azure Cloud Support / Technical Support opportunities
+```
+
+<br />
+
+<div align="center">
+  <img src="./assets/hud-footer.svg" alt="End of transmission — open to Azure Cloud Support & Technical Support Engineer roles" width="100%" />
+</div>
