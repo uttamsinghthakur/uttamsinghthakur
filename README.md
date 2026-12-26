@@ -5,7 +5,7 @@
     <img src="https://img.shields.io/badge/PORTFOLIO-LIVE_SITE-0b1220?style=for-the-badge&logo=googlechrome&logoColor=00f0ff&labelColor=061325" alt="Portfolio Website" />
   </a>
   <a href="https://linkedin.com/in/uttamsinghthakur">
-    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0b1220?style=for-the-badge&logo=linkedin&logoColor=38bdf8&labelColor=061325" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0b1220?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM4YmRmOCI%2BPHBhdGggZD0iTTQuOTggMy41YTIuNSAyLjUgMCAxIDEgMCA1IDIuNSAyLjUgMCAwIDEgMC01ek0zIDkuNzVoNHYxMS4yNUgzVjkuNzV6bTcgMGgzLjh2MS41NWguMDVjLjUzLS45OCAxLjgzLTIuMDIgMy43Ny0yLjAyIDQuMDMgMCA0Ljc4IDIuNjUgNC43OCA2LjF2NS42MmgtNHYtNC45OGMwLTEuMTktLjAyLTIuNzItMS42Ni0yLjcyLTEuNjYgMC0xLjkxIDEuMy0xLjkxIDIuNjN2NS4wN2gtNFY5Ljc1eiIvPjwvc3ZnPg%3D%3D&labelColor=061325" alt="LinkedIn" />
   </a>
   <a href="https://x.com/uttamsinghthakur">
     <img src="https://img.shields.io/badge/X-FOLLOW-0b1220?style=for-the-badge&logo=x&logoColor=e0f2fe&labelColor=061325" alt="X / Twitter" />
@@ -64,20 +64,20 @@ directive:   "Build repeatable labs, incident runbooks & read-only diagnostics
 <div align="center">
 
 **Cloud & Infrastructure**  
-![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Azure CLI](https://img.shields.io/badge/Azure_CLI-0891B2?style=flat-square&logo=windowsterminal&logoColor=00f0ff)
+![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik01LjUgMTlMMTAuOCA0aDMuMWwtNC45IDE1SDUuNXptNC42LTMuMmwzLjgtMi4xIDIuMiA1LjNIOS4zbC44LTMuMnptMi44LTguOUwxOSAxOWgtMi41bC00LjMtMTAuMi43LTEuOXoiLz48L3N2Zz4%3D)
+![Azure CLI](https://img.shields.io/badge/Azure_CLI-0891B2?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDBmMGZmIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cG9seWxpbmUgcG9pbnRzPSI0IDE3IDEwIDExIDQgNSIvPjxsaW5lIHgxPSIxMiIgeTE9IjE5IiB4Mj0iMjAiIHkyPSIxOSIvPjwvc3ZnPg%3D%3D)
 ![Terraform](https://img.shields.io/badge/Terraform_Basics-0b1220?style=flat-square&logo=terraform&logoColor=7dd3fc)
 ![Git](https://img.shields.io/badge/Git-0b1220?style=flat-square&logo=git&logoColor=38bdf8)
 ![GitHub](https://img.shields.io/badge/GitHub-0b1220?style=flat-square&logo=github&logoColor=e0f2fe)
 
 **Automation & Diagnostics**  
-![PowerShell](https://img.shields.io/badge/PowerShell-0b1220?style=flat-square&logo=powershell&logoColor=38bdf8)
+![PowerShell](https://img.shields.io/badge/PowerShell-0b1220?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cG9seWxpbmUgcG9pbnRzPSI1IDE4IDExIDEyIDUgNiIvPjxsaW5lIHgxPSIxMyIgeTE9IjE4IiB4Mj0iMTkiIHkyPSIxOCIvPjwvc3ZnPg%3D%3D)
 ![Bash](https://img.shields.io/badge/Bash-0b1220?style=flat-square&logo=gnubash&logoColor=5eead4)
 ![Python](https://img.shields.io/badge/Python_Basics-0b1220?style=flat-square&logo=python&logoColor=7dd3fc)
 ![Azure Monitor](https://img.shields.io/badge/Azure_Monitor_%26_KQL-0b1220?style=flat-square&logoColor=00f0ff)
 
 **Systems & Networking**  
-![Windows Server](https://img.shields.io/badge/Windows_Server-0b1220?style=flat-square&logo=windows&logoColor=38bdf8)
+![Windows Server](https://img.shields.io/badge/Windows_Server-0b1220?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM4YmRmOCI%2BPHBhdGggZD0iTTMgNC41TDEwLjUgMy40VjExSDNWNC41em04LjgtMS4zTDIxIDJ2OWgtOS4yVjMuMnpNMyAxMi4yaDcuNXY3LjZMMyAxOC43di02LjV6bTguOCAwSDIxVjIxbC05LjItMS4zdi03LjV6Ii8%2BPC9zdmc%2B)
 ![Linux](https://img.shields.io/badge/Linux-0b1220?style=flat-square&logo=linux&logoColor=5eead4)
 ![Networking](https://img.shields.io/badge/TCP%2FIP_%C2%B7_DNS_%C2%B7_NSG_%C2%B7_VNet-0b1220?style=flat-square&logoColor=00f0ff)
 ![SSH & RDP](https://img.shields.io/badge/SSH_%26_RDP_Triage-0b1220?style=flat-square&logoColor=7dd3fc)
