@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="divLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="divRight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="0" y1="12" x2="574" y2="12" stroke="url(#divLeft)" stroke-width="1.2"/>
+  <line x1="626" y1="12" x2="1200" y2="12" stroke="url(#divRight)" stroke-width="1.2"/>
+  <polygon points="600,4 612,12 600,20 588,12" fill="#071226" stroke="#00f0ff" stroke-width="1.5"/>
+  <circle cx="600" cy="12" r="2.2" fill="#00f0ff">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="578" cy="12" r="1.5" fill="#38bdf8" opacity="0.7"/>
+  <circle cx="622" cy="12" r="1.5" fill="#38bdf8" opacity="0.7"/>
+</svg>
